@@ -35,8 +35,8 @@ Fight your way through sectors made up of waves, defeating bosses along the way.
 ## Stats
 <div align="center">
 <table>
-<tr><td>Visits</td><td><b><!--TOTAL-->6<!--/--></b></td></tr>
-<tr><td>Runs launched</td><td><b><!--launch-->1<!--/--></b></td></tr>
+<tr><td>Visits</td><td><b><!--TOTAL-->8<!--/--></b></td></tr>
+<tr><td>Runs launched</td><td><b><!--launch-->2<!--/--></b></td></tr>
 <tr><td>Pilots who made it home</td><td><b><!--home-->1<!--/--></b></td></tr>
 <tr><td>Pilots lost to the Dark</td><td><b><!--lost-->1<!--/--></b></td></tr>
 </table>
