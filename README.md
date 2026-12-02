@@ -8,13 +8,14 @@ A Galaga-style voxel shooter with roguelike runs. You pilot the **Kestrel** (a t
 <br>
 <br>
 
-## Play
-<h3 align="center">*Link to play*</h3>
-<div align="center">
-<a href="https://wut-lab.github.io/The-Dark-of-Space/"> Game </a>
-</div> 
+## <a href="https://wut-lab.github.io/The-Dark-of-Space/">Play</a>
+
+## <a href="https://github.com/Wut-Lab/The-Dark-of-Space/discussions/287">General Discussion</a>
+<br>
+<br>
+
 <p align="center"><img src="gameplay.gif" alt="Gameplay: the Falcon fighting its first sector" width="320"></p>
-<p align="center"><sub>Enjoying it? A ⭐ on this repo helps other people find it!</sub></p>
+<p align="center">A ⭐ on this repo helps other people find it!</p>
 <br>
 <br>
 
